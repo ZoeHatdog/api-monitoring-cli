@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "commander": "^15.1.0",
+    "typescript": "^7.1.2"
+  },
+  "name": "api-monitoring-cli",
+  "version": "1.0.0",
+  "description": "CLI for monitoring API endpoints",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "api-monitoring": "dist/cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

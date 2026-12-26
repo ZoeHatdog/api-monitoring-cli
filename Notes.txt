@@ -1,0 +1,11 @@
+
+#SHEBANG
+    Sample Code:
+    #!/usr/bin/env node
+
+    - this is used to tell the system which interpreter to use to run the script.
+
+On Package.json:
+    - bin: is used to define the command to run the script.
+    - For example: "api-monitoring": "dist/cli.js" when run on the cli the command  "api-monitoring" it will run the cli.js
+    
